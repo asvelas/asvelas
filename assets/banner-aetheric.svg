@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="Aetheric Candle Profile Banner">
+  <defs>
+    <radialGradient id="warmGlow" cx="50%" cy="62%" r="52%">
+      <stop offset="0%" stop-color="#FCAA60" stop-opacity="0.22"/>
+      <stop offset="38%" stop-color="#8C4822" stop-opacity="0.11"/>
+      <stop offset="72%" stop-color="#4E2D4A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F0A07" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4D2"/>
+      <stop offset="48%" stop-color="#FCAA60"/>
+      <stop offset="100%" stop-color="#C96F34"/>
+    </linearGradient>
+    <linearGradient id="lineFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F0A07" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#8F5C30" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FCAA60" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#8F5C30" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0F0A07" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softBloom" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <style><![CDATA[
+    .bg-glow { animation: breathe 4.6s ease-in-out infinite; }
+    .ember-1 { animation: driftA 5.2s ease-in infinite; }
+    .ember-2 { animation: driftB 6.1s ease-in 1.4s infinite; }
+    .ember-3 { animation: driftA 4.8s ease-in 2.3s infinite; }
+    .ember-4 { animation: driftB 5.7s ease-in 0.7s infinite; }
+    .ember-5 { animation: driftA 6.4s ease-in 3.1s infinite; }
+    .ember-6 { animation: driftB 5.0s ease-in 1.9s infinite; }
+    .ascii-frame { font-family: 'Courier New', Courier, monospace; font-size: 12px; fill: #6B4930; letter-spacing: 2px; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 46px; font-weight: 400; letter-spacing: 14px; fill: url(#goldText); }
+    .subtitle { font-family: 'Courier New', Courier, monospace; font-size: 13px; letter-spacing: 4.5px; fill: #C89B78; }
+    .motto { font-family: Georgia, serif; font-style: italic; font-size: 13px; letter-spacing: 1.5px; fill: #8E7382; }
+    @keyframes breathe { 0%, 100% { opacity: 0.72; } 50% { opacity: 1.0; } }
+    @keyframes driftA {
+      0%   { transform: translate(0px, 0px); opacity: 0; }
+      18%  { opacity: 0.85; }
+      100% { transform: translate(-18px, -95px); opacity: 0; }
+    }
+    @keyframes driftB {
+      0%   { transform: translate(0px, 0px); opacity: 0; }
+      18%  { opacity: 0.80; }
+      100% { transform: translate(20px, -88px); opacity: 0; }
+    }
+  ]]></style>
+
+  <!-- Unified #0F0A07 background matching both reference images -->
+  <rect width="1000" height="220" fill="#0F0A07"/>
+  <rect class="bg-glow" width="1000" height="220" fill="url(#warmGlow)"/>
+
+  <!-- Subtle ASCII altar border lines -->
+  <text x="500" y="28" text-anchor="middle" class="ascii-frame">.  :  *  .  -  =  -  .  :  *  .  -  =  -  .  :  *  .  -  =  -  .  *  :  .</text>
+  <rect x="110" y="42" width="780" height="1" fill="url(#lineFade)"/>
+
+  <!-- Main ethereal title -->
+  <text x="500" y="106" text-anchor="middle" class="title" filter="url(#softBloom)">A E T H E R I C</text>
+  <text x="500" y="136" text-anchor="middle" class="subtitle">[ VELAS  ::  CANDLELIGHT  ::  SOLITUDE ]</text>
+  <text x="500" y="168" text-anchor="middle" class="motto">"even a single flame reshapes the darkness"</text>
+
+  <rect x="160" y="188" width="680" height="1" fill="url(#lineFade)"/>
+  <text x="500" y="207" text-anchor="middle" class="ascii-frame">.  :  .  '  .  +  .  *  .  +  .  '  .  :  .</text>
+
+  <!-- Floating ASCII embers -->
+  <g filter="url(#softBloom)" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="700">
+    <text class="ember-1" x="195" y="176" fill="#FCAA60">*</text>
+    <text class="ember-2" x="285" y="190" fill="#FFD980">.</text>
+    <text class="ember-3" x="415" y="182" fill="#E07B34">'</text>
+    <text class="ember-4" x="615" y="186" fill="#FCAA60">.</text>
+    <text class="ember-5" x="740" y="178" fill="#FFD980">*</text>
+    <text class="ember-6" x="820" y="192" fill="#B87A68">'</text>
+  </g>
+</svg>
